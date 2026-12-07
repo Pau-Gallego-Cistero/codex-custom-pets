@@ -1,44 +1,78 @@
-# Codex Custom Pets Pack
+# 🐾 Codex Custom Pets Pack
 
-A collection of custom pixel-art companions designed for the Codex Pet extension in VS Code.
+A collection of original animated companions for the **[Codex Pet](https://marketplace.visualstudio.com/items?itemName=DinohouseDigitalLLC.vscode-codex-pet)** extension in VS Code: hybrid creatures and real animals, drawn as full spritesheets with idle, walking, jumping and reaction animations.
 
 <p align="center">
-  <img src="assets/preview-pl.png" height="220" alt="Codex Pets Preview">
-  <img src="assets/preview_sapo.gif" height="220" alt="Preview Stegosapo">
+  <img src="assets/stegosapo.png" height="150" alt="Stegosapo animation">
+  &nbsp;&nbsp;
+  <img src="assets/snow-leopardshark.png" height="150" alt="Snow Leopardshark animation">
+  &nbsp;&nbsp;
+  <img src="assets/african-penguin.png" height="150" alt="African Penguin animation">
 </p>
 
-> **Note:** Please keep in mind that the GIF preview suffers from low quality and stuttering. In VSCode, the Stegosaurus Toad runs fairly fluidly, looks great, and fits properly into a realistic toad size.
+<p align="center"><sub>Previews generated directly from each pet's spritesheet (walk cycle, 2× scale).</sub></p>
 
 ---
 
-## Included Pets
+## 🐸 Included Pets
 
-| Pet | Description | Status |
-| :--- | :--- | :---: |
-| **Stegosapo** | A prehistoric hybrid combining a toad and a stegosaurus. | Ready |
-| **Snow Leopardshark** | A mountain snow leopard hybrid featuring an aerodynamic shark dorsal fin. | Ready |
-| **Turquoise & White Koi** | An elegant, vibrant koi gliding across your editor. | Work in Progress |
-| **Cyborg Penguin** | A tech-rigged fishing penguin equipped with antennas and gear. | Ready |
-
----
-
-## Design & AI Workflow Disclosure
-
-- **Visual Concept & Design:** The artistic concepts and original character ideas are entirely mine. Generative AI tools were used to adapt these designs into a cohesive pixel-art sprite format.
-- **Code & Functionality:** The folder architecture, frame alignments, and configuration files needed to make these sprites fully operational within Codex were developed with heavy assistance from AI.
+| Preview | Pet | Description | Status |
+| :---: | :--- | :--- | :---: |
+| <img src="assets/stegosapo.png" width="110" alt="Stegosapo"> | **[Stegosapo](./pets/stegosapo/)** | A prehistoric hybrid of a toad and a stegosaurus, with a full jump cycle and smooth breathing. | ✅ Ready |
+| <img src="assets/snow-leopardshark.png" width="110" alt="Snow Leopardshark"> | **[Snow Leopardshark](./pets/snow-leopardshark/)** | A mountain snow leopard cub with an aerodynamic shark dorsal fin. | ✅ Ready |
+| <img src="assets/african-penguin.png" width="70" alt="African Penguin"> | **[African Penguin](./pets/pinguino-sudafricano/)** | A realistic African penguin that waddles, flaps its flippers and belly-slides. | ✅ Ready |
+| — | **[Turquoise & White Koi](./pets/turquoise-koi/)** | An elegant, vibrant koi gliding across your editor. | 🚧 Work in Progress |
 
 ---
 
-## Installation
+## 📂 Repository Structure
+
+```text
+codex-custom-pets/
+├── assets/                     # Animated previews used in this README
+├── pets/
+│   ├── stegosapo/              # pet.json, spritesheet and reference artwork
+│   ├── snow-leopardshark/      # pet.json, spritesheet + seamless variant
+│   ├── pinguino-sudafricano/   # pet.json, spritesheet + seamless variant
+│   └── turquoise-koi/          # Reference artwork (in progress)
+├── LICENSE
+└── README.md
+```
+
+Each ready pet folder contains a `pet.json` and its spritesheet (an 8 × 9 grid of 192 × 208 px cells). Some pets also include a `nonstandard-seamless/` variant with more frames per animation and custom speeds for smoother motion.
+
+---
+
+## ⚙️ Installation
 
 ### Prerequisites
-Make sure you have the [Codex Pet](https://marketplace.visualstudio.com/items?itemName=DinohouseDigitalLLC.vscode-codex-pet) extension installed in VS Code:
-* Extension ID: `dinohousedigitalllc.vscode-codex-pet`
+Install the **[Codex Pet](https://marketplace.visualstudio.com/items?itemName=DinohouseDigitalLLC.vscode-codex-pet)** extension in VS Code (extension ID: `dinohousedigitalllc.vscode-codex-pet`).
 
----
-
-### Step-by-Step Setup
+### Step-by-step setup
 
 1. **Clone or download** this repository:
    ```bash
    git clone https://github.com/Pau-Gallego-Cistero/codex-custom-pets.git
+   ```
+2. **Copy the pet folder** you want (for example `pets/stegosapo`) into the extension's pets directory:
+
+   | OS | Path |
+   | :--- | :--- |
+   | Windows | `%APPDATA%\Code\User\globalStorage\dinohousedigitalllc.vscode-codex-pet\pets\` |
+   | macOS | `~/Library/Application Support/Code/User/globalStorage/dinohousedigitalllc.vscode-codex-pet/pets/` |
+   | Linux | `~/.config/Code/User/globalStorage/dinohousedigitalllc.vscode-codex-pet/pets/` |
+
+3. **Reload VS Code** (`Developer: Reload Window`) and choose the new pet in the Codex Pet extension.
+
+---
+
+## 🎨 Design & AI Workflow Disclosure
+
+- **Visual concept & design:** the artistic concepts and original character ideas are entirely mine. Generative AI tools were used to adapt these designs into a cohesive sprite format.
+- **Code & functionality:** the folder architecture, frame alignment and configuration files needed to make the sprites work in Codex were developed with heavy AI assistance.
+
+---
+
+## 📄 License
+
+Distributed under the [MIT License](LICENSE).

@@ -3,11 +3,11 @@
 A collection of original animated companions for the **[Codex Pet](https://marketplace.visualstudio.com/items?itemName=DinohouseDigitalLLC.vscode-codex-pet)** extension in VS Code: hybrid creatures and real animals, drawn as full spritesheets with idle, walking, jumping and reaction animations.
 
 <p align="center">
-  <img src="assets/stegosapo.png" height="150" alt="Stegosapo animation">
+  <img src="assets/stegosapo.png" height="50" alt="Stegosapo animation">
   &nbsp;&nbsp;
-  <img src="assets/snow-leopardshark.png" height="150" alt="Snow Leopardshark animation">
+  <img src="assets/snow-leopardshark.png" height="50" alt="Snow Leopardshark animation">
   &nbsp;&nbsp;
-  <img src="assets/african-penguin.png" height="150" alt="African Penguin animation">
+  <img src="assets/african-penguin.png" height="50" alt="African Penguin animation">
 </p>
 
 <p align="center"><sub>Previews generated directly from each pet's spritesheet (walk cycle, 2× scale).</sub></p>
@@ -18,9 +18,9 @@ A collection of original animated companions for the **[Codex Pet](https://marke
 
 | Preview | Pet | Description | Status |
 | :---: | :--- | :--- | :---: |
-| <img src="assets/stegosapo.png" width="110" alt="Stegosapo"> | **[Stegosapo](./pets/stegosapo/)** | A prehistoric hybrid of a toad and a stegosaurus, with a full jump cycle and smooth breathing. | ✅ Ready |
-| <img src="assets/snow-leopardshark.png" width="110" alt="Snow Leopardshark"> | **[Snow Leopardshark](./pets/snow-leopardshark/)** | A mountain snow leopard cub with an aerodynamic shark dorsal fin. | ✅ Ready |
-| <img src="assets/african-penguin.png" width="70" alt="African Penguin"> | **[African Penguin](./pets/pinguino-sudafricano/)** | A realistic African penguin that waddles, flaps its flippers and belly-slides. | ✅ Ready |
+| <img src="assets/stegosapo.png" width="37" alt="Stegosapo"> | **[Stegosapo](./pets/stegosapo/)** | A prehistoric hybrid of a toad and a stegosaurus, with a full jump cycle and smooth breathing. | ✅ Ready |
+| <img src="assets/snow-leopardshark.png" width="37" alt="Snow Leopardshark"> | **[Snow Leopardshark](./pets/snow-leopardshark/)** | A mountain snow leopard cub with an aerodynamic shark dorsal fin. | ✅ Ready |
+| <img src="assets/african-penguin.png" width="23" alt="African Penguin"> | **[African Penguin](./pets/pinguino-sudafricano/)** | A realistic African penguin that waddles, flaps its flippers and belly-slides. | ✅ Ready |
 | — | **[Turquoise & White Koi](./pets/turquoise-koi/)** | An elegant, vibrant koi gliding across your editor. | 🚧 Work in Progress |
 
 ---

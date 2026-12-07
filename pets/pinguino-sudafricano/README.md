@@ -1,7 +1,7 @@
 # 🐧 African Penguin (Pingüino sudafricano)
 
 <p align="center">
-  <img src="../../assets/african-penguin.png" height="240" alt="African Penguin walking animation">
+  <img src="../../assets/african-penguin.png" height="160" alt="African Penguin walking animation">
 </p>
 
 A realistic **African penguin** (*Spheniscus demersus*), the species found on the coasts of South Africa and Namibia. It waddles across your editor, flaps its flippers and, every now and then, slips and slides on its belly.

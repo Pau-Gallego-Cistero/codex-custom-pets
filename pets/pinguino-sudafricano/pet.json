@@ -1,0 +1,8 @@
+{
+  "id": "pinguino-sudafricano",
+  "displayName": "Pinguino sudafricano",
+  "description": "Pinguino africano: anda bamboleandose, aletea y a veces resbala.",
+  "spritesheetPath": "spritesheet.png",
+  "kind": "animal",
+  "scale": 1.5
+}

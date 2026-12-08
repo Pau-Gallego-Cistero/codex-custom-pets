@@ -16,7 +16,7 @@ A collection of original animated companions for the **[Codex Pet](https://marke
 
 ---
 
-## 🐸 Included Pets
+## Included Pets
 
 | Preview | Pet | Description | Status |
 | :---: | :--- | :--- | :---: |

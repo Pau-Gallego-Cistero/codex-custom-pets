@@ -1,4 +1,4 @@
-# 🐾 Codex Custom Pets Pack
+# Codex Custom Pets Pack
 
 A collection of original animated companions for the **[Codex Pet](https://marketplace.visualstudio.com/items?itemName=DinohouseDigitalLLC.vscode-codex-pet)** extension in VS Code: hybrid creatures and real animals, drawn as full spritesheets with idle, walking, jumping and reaction animations.
 

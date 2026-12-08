@@ -12,7 +12,7 @@ A collection of original animated companions for the **[Codex Pet](https://marke
   <img src="assets/turquoise-koi.png" height="50" alt="Turquoise Koi animation">
 </p>
 
-<p align="center"><sub>Previews generated directly from each pet's spritesheet (walk cycle, 2× scale).</sub></p>
+<p align="center"><sub>Previews generated directly from each pet's spritesheet (walk cycle).</sub></p>
 
 ---
 

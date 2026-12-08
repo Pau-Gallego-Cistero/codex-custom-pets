@@ -8,6 +8,8 @@ A collection of original animated companions for the **[Codex Pet](https://marke
   <img src="assets/snow-leopardshark.png" height="50" alt="Snow Leopardshark animation">
   &nbsp;&nbsp;
   <img src="assets/african-penguin.png" height="50" alt="African Penguin animation">
+  &nbsp;&nbsp;
+  <img src="assets/turquoise-koi.png" height="50" alt="Turquoise Koi animation">
 </p>
 
 <p align="center"><sub>Previews generated directly from each pet's spritesheet (walk cycle, 2× scale).</sub></p>
@@ -21,7 +23,7 @@ A collection of original animated companions for the **[Codex Pet](https://marke
 | <img src="assets/stegosapo.png" width="37" alt="Stegosapo"> | **[Stegosapo](./pets/stegosapo/)** | A prehistoric hybrid of a toad and a stegosaurus, with a full jump cycle and smooth breathing. | ✅ Ready |
 | <img src="assets/snow-leopardshark.png" width="37" alt="Snow Leopardshark"> | **[Snow Leopardshark](./pets/snow-leopardshark/)** | A mountain snow leopard cub with an aerodynamic shark dorsal fin. | ✅ Ready |
 | <img src="assets/african-penguin.png" width="23" alt="African Penguin"> | **[African Penguin](./pets/pinguino-sudafricano/)** | A realistic African penguin that waddles, flaps its flippers and belly-slides. | ✅ Ready |
-| — | **[Turquoise & White Koi](./pets/turquoise-koi/)** | An elegant, vibrant koi that swims across your editor and turns around at the edges. Its animations are still being built. | 🚧 Under construction |
+| <img src="assets/turquoise-koi.png" width="37" alt="Turquoise Koi"> | **[Turquoise & White Koi](./pets/turquoise-koi/)** | An elegant, vibrant koi that swims across your editor and turns around at the edges. Its animations are still being built. | 🚧 Under construction |
 
 ---
 

@@ -1,4 +1,4 @@
-# 🐆 Snow Leopardshark
+# Snow Leopardshark
 
 <p align="center">
   <img src="../../assets/snow-leopardshark.png" height="80" alt="Snow Leopardshark walking animation">

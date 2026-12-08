@@ -21,7 +21,7 @@ A collection of original animated companions for the **[Codex Pet](https://marke
 | <img src="assets/stegosapo.png" width="37" alt="Stegosapo"> | **[Stegosapo](./pets/stegosapo/)** | A prehistoric hybrid of a toad and a stegosaurus, with a full jump cycle and smooth breathing. | ✅ Ready |
 | <img src="assets/snow-leopardshark.png" width="37" alt="Snow Leopardshark"> | **[Snow Leopardshark](./pets/snow-leopardshark/)** | A mountain snow leopard cub with an aerodynamic shark dorsal fin. | ✅ Ready |
 | <img src="assets/african-penguin.png" width="23" alt="African Penguin"> | **[African Penguin](./pets/pinguino-sudafricano/)** | A realistic African penguin that waddles, flaps its flippers and belly-slides. | ✅ Ready |
-| — | **[Turquoise & White Koi](./pets/turquoise-koi/)** | An elegant, vibrant koi gliding across your editor. | 🚧 Work in Progress |
+| — | **[Turquoise & White Koi](./pets/turquoise-koi/)** | An elegant, vibrant koi that swims across your editor and turns around at the edges. Its animations are still being built. | 🚧 Under construction |
 
 ---
 
@@ -34,7 +34,7 @@ codex-custom-pets/
 │   ├── stegosapo/              # pet.json, spritesheet and reference artwork
 │   ├── snow-leopardshark/      # pet.json, spritesheet + seamless variant
 │   ├── pinguino-sudafricano/   # pet.json, spritesheet + seamless variant
-│   └── turquoise-koi/          # Reference artwork (in progress)
+│   └── turquoise-koi/          # Reference artwork (under construction)
 ├── LICENSE
 └── README.md
 ```

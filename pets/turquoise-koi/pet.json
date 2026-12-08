@@ -1,0 +1,7 @@
+{
+    "id":  "turquoise-koi",
+    "displayName":  "Turquoise Koi",
+    "description":  "Turquoise and white koi: swims across the editor and turns around (draft, work in progress).",
+    "spritesheetPath":  "spritesheet.png",
+    "kind":  "animal"
+}

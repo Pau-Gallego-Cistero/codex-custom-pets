@@ -1,4 +1,4 @@
-# 🐧 African Penguin (Pingüino sudafricano)
+# African Penguin (Pingüino sudafricano)
 
 <p align="center">
   <img src="../../assets/african-penguin.png" height="120" alt="African Penguin walking animation">

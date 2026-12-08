@@ -1,10 +1,10 @@
 # Stegosapo
 
 <p align="center">
-  <img src="../../assets/stegosapo.png" height="120" alt="Stegosapo jumping animation">
+  <img src="../../assets/stegosapo.png" height="80" alt="Stegosapo jumping animation">
 </p>
 
-A prehistoric hybrid: half **toad**, half **stegosaurus**, with the plated back and spiky tail of a dinosaur and the legs of a frog. Instead of walking, it crosses your editor in long leaps: it crouches, launches itself forward, glides through the air and lands with a soft bounce. When it is resting, it breathes calmly.
+A prehistoric hybrid: half **toad**, half **stegosaurus**, with the plated back and spiky tail of a dinosaur. It moves across your editor in small hops and, when it is not moving, it simply breathes.
 
 ---
 
@@ -12,14 +12,14 @@ A prehistoric hybrid: half **toad**, half **stegosaurus**, with the plated back 
 
 | Action | What it does | Frames |
 | :--- | :--- | :---: |
-| `idle` | Stands still, breathing gently | 6 |
-| `running-right` / `running-left` | Crosses the screen in long jumps: crouch, take-off, flight, landing and recovery | 8 / 8 |
-| `waving` | Greets you with a short breath | 4 |
-| `jumping` | Jumps on the spot and lands again | 5 |
-| `failed` | Crouches against the ground and rests | 8 |
-| `waiting` | Shown while Codex waits for your input | 6 |
-| `running` | Shown while Codex is working | 6 |
-| `review` | Shown while Codex reviews changes | 6 |
+| `idle` | Breathes gently | 6 |
+| `running-right` / `running-left` | Moves sideways in small hops | 8 / 8 |
+| `waving` | Breathes gently | 4 |
+| `jumping` | One small hop | 5 |
+| `failed` | Stays crouched, without moving | 8 |
+| `waiting` | Breathes gently while Codex waits for your input | 6 |
+| `running` | Breathes gently while Codex is working | 6 |
+| `review` | Breathes gently while Codex reviews changes | 6 |
 
 ---
 

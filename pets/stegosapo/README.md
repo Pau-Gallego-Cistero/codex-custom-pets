@@ -14,12 +14,8 @@ A prehistoric hybrid: half **toad**, half **stegosaurus**, with the plated back 
 | :--- | :--- | :---: |
 | `idle` | Breathes gently | 6 |
 | `running-right` / `running-left` | Moves sideways in small hops | 8 / 8 |
-| `waving` | Breathes gently | 4 |
 | `jumping` | One small hop | 5 |
 | `failed` | Stays crouched, without moving | 8 |
-| `waiting` | Breathes gently while Codex waits for your input | 6 |
-| `running` | Breathes gently while Codex is working | 6 |
-| `review` | Breathes gently while Codex reviews changes | 6 |
 
 ---
 
